@@ -28,6 +28,10 @@ This repository showcases my Power BI projects completed during the Data Analyti
 
 This project explores sales performance using interactive visualizations and AI-powered analytical features in Power BI.
 
+### Dashboard Preview
+
+![AI-Powered Sales Analytics Dashboard](./module-14-ai-sales-dashboard.png)
+
 ### Key Performance Indicators
 
 | KPI | Result |
